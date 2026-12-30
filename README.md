@@ -63,6 +63,4 @@ I'm always open to learning opportunities, collaborating on projects, and connec
 
 ### "Learning, building, and growing — one commit at a time." 💻
 
-![Profile Views](https://komarev.com/ghpvc/?username=cosmica024&color=blue&style=flat-square&label=Profile+Views)
-
 </div>
